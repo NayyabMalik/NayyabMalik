@@ -22,7 +22,7 @@ class NayyabMalik:
         self.name        = "Nayyab Malik"
         self.role        = "AI Engineer @ Aridian Technologies"
         self.location    = "Rawalpindi, Pakistan 🇵🇰"
-        self.education   = "BSc Artificial Intelligence @ NUML, Islamabad (Gold Medalist)"
+        self.education   = "BS Artificial Intelligence @ NUML, Islamabad (Gold Medalist)"
         self.focus       = [
             "Agentic AI & Multi-Agent Systems",
             "Voice AI (Urdu/English) & Real-Time Agents",
@@ -335,7 +335,7 @@ CNN model for detecting pneumonia from chest X-ray images, reaching 90% accuracy
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐
-│  🎓  BSc Artificial Intelligence                                   │
+│  🎓  BS Artificial Intelligence                                    │
 │      National University of Modern Languages (NUML), Islamabad     │
 │      📅 Feb 2022 – Feb 2026  |  🏅 Gold Medalist · CGPA 3.93       │
 │                                                                    │
@@ -367,8 +367,8 @@ CNN model for detecting pneumonia from chest X-ray images, reaching 90% accuracy
 | 🏁 | [UBL National Innovation Hackathon](https://drive.google.com/file/d/1zt1vG9kaviLEGHsgisvJeXTAtVF2g5om/view?usp=drive_link) | UBL & NIC Karachi |
 | 💡 | [Ideathon](https://drive.google.com/file/d/1tINoS2sD4vmPPBfF7Rf1gNOr5hlRMbXh/view?usp=drive_link) | Numlogic (NUML) |
 | 🤝 | [Agentic AI Meetup](https://drive.google.com/file/d/182N15Ksddv1JumbGonObVgAizT7N78dX/view?usp=drive_link) | DataYard |
-| 🌍 | AI Mentorship Program | Million Women Mentors (S&P Global Foundation) |
-| 🧪 | National Talent Olympiad | Noble Testing Agency |
+| 🌍 | [AI Mentorship Program](https://drive.google.com/file/d/1XsI35fp7GMbhrOBgtOQnPLesbp4eA_Z4/view?usp=drive_link) | Million Women Mentors (S&P Global Foundation) |
+| 🧪 | [National Talent Olympiad](https://drive.google.com/file/d/17s1KevhJqhmvTtxI3HVW-X-2N-CcwEnY/view?usp=drive_link) | Noble Testing Agency |
 
 </div>
 
