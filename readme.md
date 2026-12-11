@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nayyab%20Malik&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%7C%20Building%20the%20Future%20with%20Intelligence&descAlignY=58&descSize=17&descColor=a78bfa" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&random=false&width=700&lines=🤖+Agentic+AI+%7C+LangChain+%7C+MCP+Servers;🧠+Deep+Learning+%7C+Computer+Vision+%7C+NLP;📊+Machine+Learning+%7C+Data+Analysis;🚀+Building+Intelligent+Systems+from+Pakistan)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&random=false&width=700&lines=🤖+Agentic+AI+%7C+LangChain+%7C+MCP+Servers;🎙️+Voice+AI+%7C+STT+%7C+TTS+%7C+Urdu+%26+English;🧠+RAG+%7C+LLM+Fine-Tuning+%7C+NLP;☁️+MLOps+%7C+AWS+%7C+Docker+%7C+CI%2FCD;🚀+Building+Intelligent+Systems+from+Pakistan)](https://git.io/typing-svg)
 
 <br/>
 
@@ -20,18 +20,18 @@
 class NayyabMalik:
     def __init__(self):
         self.name        = "Nayyab Malik"
-        self.role        = "AI Engineer"
+        self.role        = "AI Engineer @ Aridian Technologies"
         self.location    = "Rawalpindi, Pakistan 🇵🇰"
-        self.education   = "BSc Artificial Intelligence @ NUML, Islamabad"
+        self.education   = "BSc Artificial Intelligence @ NUML, Islamabad (Gold Medalist)"
         self.focus       = [
             "Agentic AI & Multi-Agent Systems",
-            "Large Language Models (LLMs) & RAG",
-            "Deep Learning & Computer Vision",
-            "Natural Language Processing",
-            "Machine Learning & Data Analysis"
+            "Voice AI (Urdu/English) & Real-Time Agents",
+            "Large Language Models (LLMs), RAG & Fine-Tuning",
+            "MLOps & Cloud Deployment (AWS, Databricks)",
+            "Deep Learning, Computer Vision & NLP"
         ]
-        self.tools       = ["LangChain", "LangSmith", "MCP Servers", "HuggingFace", "OpenCV"]
-        self.currently   = "🔭 Building AI Agents & LLM-powered applications"
+        self.tools       = ["LangChain", "LangGraph", "MCP Servers", "HuggingFace", "AWS", "Docker"]
+        self.currently   = "🔭 Building voice agents, RAG systems & LLM-powered applications"
         self.fun_fact    = "💡 I believe every dataset has a story waiting to be told"
 
     def contact(self):
@@ -46,10 +46,17 @@ class NayyabMalik:
 
 ### 🤖 Agentic AI & LLMs
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-FF6B35?style=for-the-badge&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![MCP](https://img.shields.io/badge/MCP_Servers-6D28D9?style=for-the-badge&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+### 🎙️ Voice AI
+![STT](https://img.shields.io/badge/Speech--to--Text-6D28D9?style=for-the-badge&logoColor=white)
+![TTS](https://img.shields.io/badge/Text--to--Speech-7C3AED?style=for-the-badge&logoColor=white)
+![Voice Agents](https://img.shields.io/badge/Real--Time_Voice_Agents-A78BFA?style=for-the-badge&logoColor=white)
 
 ### 🧠 Deep Learning & Vision
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -64,6 +71,12 @@ class NayyabMalik:
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
+### ☁️ Cloud & MLOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 ### 🌐 Web & Deployment
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -77,28 +90,72 @@ class NayyabMalik:
 
 ## 🚀 Featured Projects
 
-> *A selection of my best work — from agentic pipelines to deep learning systems*
+> *A selection of my best work — from voice agents and RAG pipelines to MLOps and deep learning systems*
 
 <table>
 <tr>
 <td width="50%">
 
-### 🧠 [QuizifyPDF](https://github.com/NayyabMalik/QuizifyPDF)
-**Generative AI · Document AI · LLMs**
+### ⚖️ [Qanoon Rahnuma — Pakistan Laws AI](https://github.com/NayyabMalik/Qanoon-Rahnuma-PK-LAWS)
+**RAG · Databricks · LangGraph**
 
-Automatically generates quizzes from any PDF document using LLMs. Upload study material and get intelligent MCQs and Q&A pairs — great for students and educators.
+AI assistant that answers Pakistani law questions from 15 official law PDFs, organized in Bronze/Silver/Gold layers. Found the correct law section in 28 of 31 scored test questions.
 
-`Python` `LangChain` `LLMs` `MIT License`
+`Python` `Databricks` `LangGraph` `Vector Search`
+
+</td>
+<td width="50%">
+
+### 🧪 [LLM Fine-Tuning Pipeline](https://github.com/NayyabMalik/car-rental-email-automation-llm-finetuning-pipeline)
+**LLMs · QLoRA · AWS SageMaker**
+
+Fine-tuned 6 open models (Llama 3.2, Qwen2.5, Phi-3.5) with QLoRA to write policy-correct customer emails. Compared INT8, NF4, GPTQ and AWQ quantization; served with vLLM at 457 tokens/s.
+
+`Python` `QLoRA` `vLLM` `SageMaker`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🚗 [Vehicle Insurance MLOps Pipeline](https://github.com/NayyabMalik/Vehicle-Insurance-Prediction-MLOps)
+**MLOps · AWS · CI/CD**
+
+End-to-end ML pipeline: data from S3, preprocessing, training, and a Streamlit app, deployed to EC2 with GitHub Actions. Models are chosen by F1-score and the best one is saved to S3 automatically.
+
+`Python` `AWS S3` `EC2` `Docker` `GitHub Actions`
+
+</td>
+<td width="50%">
+
+### 🎙️ [Calling Agent — Voice Ordering SaaS](https://calling-agent.aridiandemo.com/)
+**Voice AI · STT · TTS · Aridian Technologies**
+
+Multilingual (Urdu/English) voice agent where restaurant customers place orders by phone. Picked the best 2 of 10 shortlisted models; the STT → LLM → TTS pipeline responds in 1–3 seconds.
+
+`Python` `STT` `TTS` `LLMs`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📚 [Hidayah Tech Publisher](https://hidayah-tech-publisher.vercel.app/)
+**Speech-to-Text · Web App · Final Year Project**
+
+Publishing platform that converts audio content into high-quality text and presents it on a full website. Built with 2 teammates, 2 tech leads and 3 industry supervisors; now in testing.
+
+`Python` `Speech-to-Text` `Web`
 
 </td>
 <td width="50%">
 
 ### ✍️ [BlogForge AI](https://github.com/NayyabMalik/BlogForge-AI)
-**Generative AI · Content Automation**
+**Generative AI · Multi-Agent**
 
-AI-powered blog generation system that creates structured, SEO-ready content using LLMs. Handles topic research, drafting, and formatting automatically.
+Multi-agent app where an orchestrator plans a newsletter from a topic and worker agents each complete one task and return results.
 
-`Python` `LLMs` `CSS` `Streamlit`
+`Python` `LangGraph` `LLMs` `Streamlit`
 
 </td>
 </tr>
@@ -127,12 +184,34 @@ An expense tracking tool built as an MCP (Model Context Protocol) server, enabli
 <tr>
 <td width="50%">
 
-### 📺 [YouTube AI Assistant](https://github.com/NayyabMalik/YouTube-AI-Assistant)
-**NLP · LangChain · Conversational AI**
+### 🤝 [PANM Agent — n8n Assistant](https://github.com/NayyabMalik/PANM_Agent-n8n-automation-workflow)
+**Automation · n8n · LLMs**
 
-Conversational AI assistant that ingests YouTube video content and enables natural language Q&A over transcripts using LangChain pipelines.
+Personal AI assistant built in n8n that helps a freelancer pick best-fit clients, logs meeting details, drafts documents and proposals, and sends client emails through Gmail.
 
-`Python` `LangChain` `NLP` `MIT License`
+`n8n` `LLMs` `Gmail`
+
+</td>
+<td width="50%">
+
+### 📈 [Sales Forecasting Web App](https://github.com/NayyabMalik/Sales-Forecasting-Web-Application)
+**ML · Forecasting · Web App**
+
+Users upload sales data and get automatic cleaning, visualizations and forecasts up to 5–10 years ahead, with a chatbot that explains the results.
+
+`Python` `Flask` `Plotly` `ML`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🧠 [QuizifyPDF](https://github.com/NayyabMalik/QuizifyPDF)
+**Generative AI · Document AI · LLMs**
+
+Automatically generates quizzes from any PDF document using LLMs. Upload study material and get intelligent MCQs and Q&A pairs — great for students and educators.
+
+`Python` `LangChain` `LLMs` `MIT License`
 
 </td>
 <td width="50%">
@@ -143,6 +222,28 @@ Conversational AI assistant that ingests YouTube video content and enables natur
 Chat with your documents — an LLM-powered summarizer and Q&A tool built with LangChain and Streamlit for PDF document understanding.
 
 `Python` `LangChain` `Streamlit` `MIT License`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📺 [YouTube AI Assistant](https://github.com/NayyabMalik/YouTube-AI-Assistant)
+**NLP · LangChain · Conversational AI**
+
+Conversational AI assistant that ingests YouTube video content and enables natural language Q&A over transcripts using LangChain pipelines.
+
+`Python` `LangChain` `NLP` `MIT License`
+
+</td>
+<td width="50%">
+
+### 🙂 [Face Recognition with Unknown Class](https://github.com/NayyabMalik/Face-Recognition-System-with-Unknown-Class)
+**Computer Vision · CNN · Open-Set**
+
+CNN face recognizer built on a custom dataset of up to 5,000 photos; identifies known people and labels everyone else as "Unknown".
+
+`Python` `CNN` `Deep Learning`
 
 </td>
 </tr>
@@ -160,33 +261,11 @@ Real-time anomaly detection system for CCTV surveillance footage. Detects suspic
 <td width="50%">
 
 ### 🫁 [Pneumonia Detection (X-Ray)](https://github.com/NayyabMalik/Pneumonia-Detection-Using-Chest-X-Rays)
-**Medical AI · CNN · Transfer Learning**
+**Medical AI · CNN**
 
-CNN-based model for detecting pneumonia from chest X-ray images with high accuracy using transfer learning on medical imaging datasets.
+CNN model for detecting pneumonia from chest X-ray images, reaching 90% accuracy using dropout and early stopping to prevent overfitting.
 
 `Python` `TensorFlow` `CNN` `Medical AI`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🧠 [Alzheimer's Disease Prediction](https://github.com/NayyabMalik/Alzheimer-s-Disease-Prediction-)
-**Healthcare AI · Classification · ML**
-
-ML pipeline for predicting Alzheimer's disease progression from clinical features — includes EDA, feature engineering, and model comparison.
-
-`Python` `Scikit-Learn` `Healthcare AI`
-
-</td>
-<td width="50%">
-
-### 📈 [Sales Forecasting Web App](https://github.com/NayyabMalik/Sales-Forecasting-Web-Application)
-**ML · Time Series · Web App**
-
-End-to-end sales forecasting application with an interactive web interface using time-series models for business demand prediction.
-
-`Python` `ML` `Streamlit` `MIT License`
 
 </td>
 </tr>
@@ -194,7 +273,7 @@ End-to-end sales forecasting application with an interactive web interface using
 
 <div align="center">
 
-[![View All 34 Repos](https://img.shields.io/badge/🗂️_Explore_All_34_Repositories-6D28D9?style=for-the-badge)](https://github.com/NayyabMalik?tab=repositories)
+[![View All Repos](https://img.shields.io/badge/🗂️_Explore_All_Repositories-6D28D9?style=for-the-badge)](https://github.com/NayyabMalik?tab=repositories)
 
 </div>
 
@@ -214,23 +293,35 @@ End-to-end sales forecasting application with an interactive web interface using
 
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
-║  🤖  Machine Learning Intern                                         ║
-║      Siber Koza — Cyber & AI Innovators                             ║
-║      📅 Jul 2024 – Sep 2024  |  📍 Rawalpindi, PK                  ║
+║  🎙️  AI Engineer                                                     ║
+║      Aridian Technologies                                            ║
+║      📅 Jun 2026 – Present  |  📍 Rawalpindi, PK                     ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  ▸ Built & deployed ML models for real-world production use cases   ║
-║  ▸ Collaborated on cutting-edge AI research initiatives             ║
-║  ▸ Gained hands-on experience with end-to-end AI pipelines          ║
+║  ▸ Researched 30+ voice AI platforms, shortlisted 10, picked best 2  ║
+║  ▸ Built an STT → LLM → TTS pipeline with 1–3 second response time   ║
+║  ▸ Added guardrails to a support chatbot: attack rate down up to 90% ║
+║  ▸ Built Calling Agent (restaurant orders) & Dialseat (reservations) ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  🤖  Machine Learning Intern                                         ║
+║      Siber Koza — Cyber & AI Innovators                              ║
+║      📅 Jun 2024 – Sep 2024  |  📍 Rawalpindi, PK                    ║
+╠══════════════════════════════════════════════════════════════════════╣
+║  ▸ Log anomaly detection on unlabeled data: DBSCAN reached ~90% acc. ║
+║  ▸ Tuned the model to reduce false negatives (missed real alerts)    ║
+║  ▸ Compared 10+ LLMs for a meeting assistant; chose Mistral NeMo     ║
+║    and Mathstral 7B for good summaries at low cost                   ║
 ╚══════════════════════════════════════════════════════════════════════╝
 
 ╔══════════════════════════════════════════════════════════════════════╗
 ║  📡  Market Analyst Intern                                           ║
-║      National Incubation Center of Aerospace & Technology           ║
-║      📅 May 2024 – Jul 2024                                         ║
+║      National Incubation Center of Aerospace & Technology            ║
+║      📅 May 2024 – Jun 2024  |  📍 Rawalpindi, PK                    ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  ▸ Conducted market research for emerging aerospace technologies     ║
-║  ▸ Delivered data-driven insights to support business development   ║
-║  ▸ Thrived in a high-paced innovation & startup environment         ║
+║  ▸ Analyzed 6,885 Punjab crime records (15 crime types) to find      ║
+║    the areas with the highest motor vehicle theft                    ║
+║  ▸ Combined 3 datasets and presented insights to stakeholders        ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -243,37 +334,41 @@ End-to-end sales forecasting application with an interactive web interface using
 <div align="center">
 
 ```
-┌─────────────────────────────────────────────────────────────────────┐
-│  🎓  BSc Artificial Intelligence                                    │
-│      National University of Modern Languages (NUML), Islamabad      │
-│      📅 Feb 2022 – Feb 2026                                         │
-│                                                                     │
+┌────────────────────────────────────────────────────────────────────┐
+│  🎓  BSc Artificial Intelligence                                   │
+│      National University of Modern Languages (NUML), Islamabad     │
+│      📅 Feb 2022 – Feb 2026  |  🏅 Gold Medalist · CGPA 3.93       │
+│                                                                    │
 │  Core: ML · Deep Learning · NLP · Computer Vision · Data Science   │
-└─────────────────────────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────────────────────┘
 
-┌─────────────────────────────────────────────────────────────────────┐
-│  🌐  Summer AI Camp                                                  │
-│      Community AI Inc., Louisville, Kentucky 🇺🇸                   │
-│      📅 Jul 2024 – Sep 2024                                         │
-│                                                                     │
+┌────────────────────────────────────────────────────────────────────┐
+│  🌐  Summer AI Camp                                                │
+│      Community AI Inc., Louisville, Kentucky 🇺🇸                    │
+│      📅 Jul 2024 – Sep 2024                                        │
+│                                                                    │
 │  International AI training · Global peers · Real-world projects    │
-└─────────────────────────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────────────────────┘
 ```
 
 </div>
 
 ---
 
-## 🏅 Certifications
+## 🏅 Certifications & Achievements
 
 <div align="center">
 
 | 🏆 | Certification | 🏢 Issuing Body |
 |:--:|--------------|----------------|
-| 🤖 | What is Generative AI | LinkedIn Learning |
-| 📊 | Machine Learning with Python | Coursera |
-| 🌍 | AI Mentorship Program | Nobel Global Foundation & Million Women Mentors |
-| 🧪 | National Talent Olympiad | Nobel Testing & Processing Agency |
+| 🤖 | [Generative AI with Large Language Models](https://drive.google.com/file/d/1w28YotFexYsLtTIdQ6oFqHtvzDHZziIi/view?usp=drive_link) | DeepLearning.AI & AWS |
+| 🤖 | [What is Generative AI](https://drive.google.com/file/d/1UimKxAIVAAfCDHQnlnd2SdcZ2s58TdY0/view?usp=drive_link) | LinkedIn Learning |
+| 📊 | [Machine Learning with Python](https://drive.google.com/file/d/1T3YufnTKXlXs9jGSsrUV6kkKB9mqXfws/view?usp=drive_link) | Coursera |
+| 🏁 | [UBL National Innovation Hackathon](https://drive.google.com/file/d/1zt1vG9kaviLEGHsgisvJeXTAtVF2g5om/view?usp=drive_link) | UBL & NIC Karachi |
+| 💡 | [Ideathon](https://drive.google.com/file/d/1tINoS2sD4vmPPBfF7Rf1gNOr5hlRMbXh/view?usp=drive_link) | Numlogic (NUML) |
+| 🤝 | [Agentic AI Meetup](https://drive.google.com/file/d/182N15Ksddv1JumbGonObVgAizT7N78dX/view?usp=drive_link) | DataYard |
+| 🌍 | AI Mentorship Program | Million Women Mentors (S&P Global Foundation) |
+| 🧪 | National Talent Olympiad | Noble Testing Agency |
 
 </div>
 
